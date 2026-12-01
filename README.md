@@ -32,8 +32,8 @@ README.md
 
 ## Integrantes:
 
-- 0050002-Luis Juan Jose Lamus Sánchez.
-- 0050004-Hernan Daniel Alvarez Ortega.
+- 0050002-Luis Juan Jose Lamus Sánchez: Planeación de diseño
+- 0050004-Hernan Daniel Alvarez Ortega: Planeacion de código
 
 ## Enlaces
 
