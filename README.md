@@ -1,6 +1,6 @@
 # Mantenimiento de Computadores
 
-Proyecto del examen final de **Mantenimiento de Computadores y Desarrollo de Aplicaciones Web** (código 193207).
+Proyecto del examen final de **Mantenimiento de Computadores y Desarrollo de Aplicaciones Web**.
 
 ## Descripción
 
@@ -37,5 +37,5 @@ README.md
 
 ## Enlaces
 
-- Sitio publicado: [(https://ljlamuss-cmyk.github.io/proyecto-web/)]
-- Repositorio: [(https://github.com/ljlamuss-cmyk/proyecto-web)]
+- Sitio publicado: https://ljlamuss-cmyk.github.io/proyecto-web/
+- Repositorio: https://github.com/ljlamuss-cmyk/proyecto-web
