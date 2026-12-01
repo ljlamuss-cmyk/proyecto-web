@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento de Computadores</title>
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado con el menú de navegación -->
+    <header>
+        <h1>Mantenimiento de Computadores</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sección de inicio -->
+        <section id="inicio">
+            <div class="texto-inicio">
+                <h2>Cuidamos tu computador</h2>
+                <p>
+                    Muchas personas y pequeños negocios tienen computadores lentos,
+                    con virus o que se dañan por falta de mantenimiento. En esta página
+                    puedes conocer nuestros servicios y solicitar la revisión de tu equipo.
+                </p>
+                <a href="#contacto" class="boton-enlace">Solicitar servicio</a>
+            </div>
+            <img src="assets/computador.svg" alt="Dibujo de un computador de escritorio">
+        </section>
+
+        <!-- Sección de servicios con filtro -->
+        <section id="servicios">
+            <h2>Nuestros servicios</h2>
+            <p>Elige una categoría para ver los servicios.</p>
+
+            <div class="filtros">
+                <button type="button" class="boton-filtro" data-categoria="todos">Todos</button>
+                <button type="button" class="boton-filtro" data-categoria="hardware">Hardware</button>
+                <button type="button" class="boton-filtro" data-categoria="software">Software</button>
+            </div>
+
+            <p id="cantidad-servicios"></p>
+
+            <div class="lista-servicios">
+                <article class="servicio" data-categoria="hardware">
+                    <h3>Limpieza interna</h3>
+                    <p>Retiramos el polvo del equipo y cambiamos la pasta térmica para que no se caliente.</p>
+                </article>
+                <article class="servicio" data-categoria="hardware">
+                    <h3>Cambio de piezas</h3>
+                    <p>Cambiamos memoria RAM, disco duro, fuente de poder y otras piezas dañadas.</p>
+                </article>
+                <article class="servicio" data-categoria="software">
+                    <h3>Instalación de programas</h3>
+                    <p>Instalamos el sistema operativo y los programas que necesites.</p>
+                </article>
+                <article class="servicio" data-categoria="software">
+                    <h3>Eliminación de virus</h3>
+                    <p>Revisamos el equipo, quitamos los virus y dejamos instalado un antivirus.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de contacto con formulario -->
+        <section id="contacto">
+            <h2>Solicita tu servicio</h2>
+            <p>Llena el formulario y nos comunicaremos contigo.</p>
+
+            <form id="formulario" novalidate>
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre">
+                    <span class="error" id="error-nombre"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="text" id="correo" name="correo">
+                    <span class="error" id="error-correo"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo de servicio</label>
+                    <select id="tipo" name="tipo">
+                        <option value="">Selecciona una opción</option>
+                        <option value="Limpieza interna">Limpieza interna</option>
+                        <option value="Cambio de piezas">Cambio de piezas</option>
+                        <option value="Instalación de programas">Instalación de programas</option>
+                        <option value="Eliminación de virus">Eliminación de virus</option>
+                    </select>
+                    <span class="error" id="error-tipo"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                    <span class="error" id="error-mensaje"></span>
+                </div>
+
+                <button type="submit" class="boton-enviar">Enviar</button>
+            </form>
+
+            <p id="mensaje-exito"></p>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Proyecto del examen final - Mantenimiento de Computadores y Desarrollo de Aplicaciones Web</p>
+        <p>
+            <a href="https://github.com/" target="_blank">Repositorio en GitHub</a>
+        </p>
+    </footer>
+
+    <!-- Archivo externo de JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
