@@ -1,6 +1,6 @@
 # Mantenimiento de Computadores
 
-Proyecto del examen final de **Mantenimiento de Computadores y Desarrollo de Aplicaciones Web** (código 193207).
+Proyecto del examen final de **Mantenimiento de Computadores y Desarrollo de Aplicaciones Web**.
 
 ## Descripción
 
@@ -30,14 +30,12 @@ assets/computador.svg
 README.md
 ```
 
-## Roles del equipo
+## Integrantes:
 
-| Integrante | Rol y responsabilidades |
-| --- | --- |
-| [Nombre del integrante 1] | [Por ejemplo: estructura HTML y estilos CSS] |
-| [Nombre del integrante 2] | [Por ejemplo: JavaScript, validación y publicación en GitHub] |
+- 0050002-Luis Juan Jose Lamus Sánchez: Planeación de diseño
+- 0050004-Hernan Daniel Alvarez Ortega: Planeacion de código
 
 ## Enlaces
 
-- Sitio publicado: [pega aquí el enlace de GitHub Pages]
-- Repositorio: [pega aquí el enlace del repositorio]
+- Sitio publicado: https://ljlamuss-cmyk.github.io/proyecto-web/
+- Repositorio: https://github.com/ljlamuss-cmyk/proyecto-web
